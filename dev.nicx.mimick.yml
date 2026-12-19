@@ -78,7 +78,7 @@ modules:
       - type: git
         url: https://github.com/nicx17/mimick.git
         tag: v9.15.4
-        commit: ef3e1b91a7e0d75efa7fc38380541412ec83ef81
+        commit: a91ff0fce29e915809941fb8fdf2ceb8dbfe1cf9
         x-checker-data:
           type: git
           tag-pattern: ^v([0-9.]+)$
